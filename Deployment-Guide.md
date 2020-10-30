@@ -1,5 +1,3 @@
-# Deployment Guide
-
 **Prerequisites**
 
 To begin, you will need:
@@ -26,7 +24,7 @@ Register one Azure AD application in your tenant's directory
 		- Select **Web**
 		- Set the URL to [https://token.botframework.com/.auth/web/redirect](https://token.botframework.com/.auth/web/redirect)
 
-![multitenant_creation](/Wiki/images/multitenant_app_creation.png)
+![multitenant_creation](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/multitenant_app_creation.png)
 
 3. Select **Register**.
 4. When the app is registered, you'll be taken to the app's **Overview** page. Copy the **Application (client) ID** and **Directory (tenant) ID**. We recommend that you save these ID's  in a text file, using an application like Notepad, so you can easily retrieve them as instructed at a later point in the process.
@@ -41,7 +39,7 @@ Register one Azure AD application in your tenant's directory
 	- Click **Add**
 	- Before leaving this page, copy the secret and save it in the text file you created earlier..
 
-![Secret overview](/Wiki/images/multitenant_app_secret.png)
+![Secret overview](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/multitenant_app_secret.png)
 
 At this point you have 3 values saved to be used later:
 - **Application (client) ID** which will be later used during ARM deployment as Bot Client Id and in manifest files as <<botId>>
@@ -55,23 +53,23 @@ If you already have a security group registered in Azure AD, then skip first 4 s
 1. Log in to the Azure Portal for your subscription, and go to the **Groups** blade [here(https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/AllGroups).
 2. Click on **New Group**.
 
-![New Security Group](/Wiki/images/NewSecurityGroup.png)
+![New Security Group](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/NewSecurityGroup.png)
 
 3. Add members (new hires) to security group.
 
-![Security Group Members](/Wiki/images/SecurityGroupAddMembers.png)
+![Security Group Members](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SecurityGroupAddMembers.png)
 
 4. Click on **Create**.
 
-![Create Security Group](/Wiki/images/CreateSecurityGroup.png)
+![Create Security Group](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/CreateSecurityGroup.png)
 
 5. Search for security group by group name.
 
-![Search Security Group](/Wiki/images/SearchSecurityGroup.png)
+![Search Security Group](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SearchSecurityGroup.png)
 
 6. Go to Security Group Overview and copy **Object ID** and save it in your text file.
 
-![Security Group Overview](/Wiki/images/SecurityGroupOverview.png)
+![Security Group Overview](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SecurityGroupOverview.png)
 
 ### Step 3: Configure SharePoint Hub
 
@@ -98,23 +96,23 @@ If you already have a security group registered in Azure AD, then skip first 4 s
 	- Application Insights
 	- Storage Account
 6. Enter a **Base Resource Name**, which the template uses to generate names for the other resources.
-	-	The app service names **(Base Resource Name)** must be Available (not Taken). Otherwise, the deployment will fail with a **Conflict** error.
-	-	Save your selected **Base Resource Name** in your text file to be used later 
+	- The app service names **(Base Resource Name)** must be Available (not Taken). Otherwise, the deployment will fail with a **Conflict** error.
+	- Save your selected **Base Resource Name** in your text file to be used later 
 7. Fill in the following IDs in the template:
 	- **Bot Client ID**: The application (client) ID of the Microsoft Teams Bot app.
-	-  **Bot Client Secret**: The client secret of the Microsoft Teams Bot app.
-	-  **Tenant Id**: The tenant ID of your application.
-	-  **Manifest Id** : This needs to be same as manifest ID provided in manifest.json file inside Manifest folder.
-	-  **Human Resource Team Link**: The url for the Microsot Teams team your Human Rresources department uses (where you want the app to send employee feedback notifications). This URL starts with https://teams.microsoft.com/l/team/. 
-	-  **Site Name**: New employee onboarding site name.
-	-  **New Hire Check List Name**: New hire onboarding checklist name.
-	-  **Site Tenant Name**: SharePoint tenant name.
-	-  **Share Feedback Form Url**: The URL for the survey new employees will take to share feedback. Go to [here](https://forms.office.com/) to create survey MS Forms and copy the link by clicking on **Share** button if not created before.
-	-  **Complete Learning Plan Url**: Complete learning plan list URL.
-	-  **New Hire Question List Name**: New hire question list name from SharePoint Hub.
-	-  **Security Group Object Id**: Security group ID (Required for user role).
-	-  **delayInPairUpNotificationInDays**: Number of days to delay in pair up notification.
-	-  **newHireRetentionPeriodInDays**: Number of days for new hire retention period.
+	- **Bot Client Secret**: The client secret of the Microsoft Teams Bot app.
+	- **Tenant Id**: The tenant ID of your application.
+	- **Manifest Id** : This needs to be same as manifest ID provided in manifest.json file inside Manifest folder.
+	- **Human Resource Team Link**: The URL for the Microsoft Teams team your Human Resources department uses (where you want the app to send employee feedback notifications). This URL starts with https://teams.microsoft.com/l/team/. 
+	- **Site Name**: New employee onboarding site name.
+	- **New Hire Check List Name**: New hire onboarding checklist name.
+	- **Site Tenant Name**: SharePoint tenant name.
+	- **Share Feedback Form URL**: The URL for the survey new employees will take to share feedback. Go to [here](https://forms.office.com/) to create survey MS Forms and copy the link by clicking on **Share** button if not created before.
+	- **Complete Learning Plan URL**: Complete learning plan list URL.
+	- **New Hire Question List Name**: New hire question list name from SharePoint Hub.
+	- **Security Group Object Id**: Security group ID (Required for user role).
+	- **delayInPairUpNotificationInDays**: Number of days to delay in pair up notification.
+	- **newHireRetentionPeriodInDays**: Number of days for new hire retention period.
 
 Make sure that you’ve pasted the values exactly as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
@@ -126,7 +124,7 @@ NOTE: If you plan to use a custom domain name instead of relying on Azure Front 
 4. Wait for the deployment to finish. You can check the progress of the deployment from the **Notifications** pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 5. Once the deployment has finished, you would be directed to a page that has the following fields:
 	- BotId - This is the **Microsoft Application ID** for the New Employee Onboarding bot.
-	-  AppDomain - This is the base domain for the New Employee Onboarding Bot. We need to add SharePoint domain as well.
+	- AppDomain - This is the base domain for the New Employee Onboarding Bot. We need to add SharePoint domain as well.
 
 ### Step 5: Set up authentication for the app
 
@@ -137,15 +135,15 @@ NOTE: If you plan to use a custom domain name instead of relying on Azure Front 
 5. Select **Accounts in any organizational directory (Any Azure AD directory - Multitenant)** under Supported account types and click **+Add a platform**.
 6. On the flyout menu, select **Web**
 
-![Set up authentication for the app](/Wiki/Images/RedirectUrlMenu.png)
+![Set up authentication for the app](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RedirectUrlMenu.png)
 
 7. Add `https://[baseresourcename].azurefd.net/signin-simple-end` under Redirect URLs and select the check boxes **Access tokens** and **ID tokens** and then click **Configure**.
 
-![Set up authentication for the app](/Wiki/Images/RedirectUrlConfiguration.png)
+![Set up authentication for the app](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RedirectUrlConfiguration.png)
 
 8. From the left menu under **Manage**, select **Expose an API**.
 
-![Set up authentication for the app](/Wiki/Images/ExposeAnApiMenu.png)
+![Set up authentication for the app](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/ExposeAnApiMenu.png)
 
 9. Select the **Set** link to generate the Application ID URI in the form of `api://{BotID}`. Insert your app Domain (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of: `api://app Domain/{BotID}`
 - for e.g.: `api://newhireonboarding.azuredfd.net/c6c1f32b-5e55-4997-881a-753cc1d563b7`.
@@ -235,7 +233,7 @@ This step covers the Teams application package creation for teams scope and make
 8. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
 9. Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-![Create the Teams app packages](/Wiki/Images/ManifestUI.PNG)
+![Create the Teams app packages]https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/ManifestUI.PNG)
 
 ## Step 8: Run the apps in Microsoft Teams
 
@@ -250,27 +248,27 @@ This step covers the Teams application package creation for teams scope and make
 1. Go to the Teams admin portal, [here](https://admin.teams.microsoft.com/dashboard)
 2. Go to **Manage app** section from side menu bar
 
-![Manage app dashboard](/Wiki/images/ManageDashboard.png)
+![Manage app dashboard](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/ManageDashboard.png)
 
 3. Search for **New Employee Onboarding** 
 
-![Search app](/Wiki/images/SearchApp.png)
+![Search app](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SearchApp.png)
 
 4. Copy the **App ID**
 
-![Copy app id](/Wiki/images/CopyAppId.png)
+![Copy app id](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/CopyAppId.png)
 
 5. Go back to Azure Portal [here](https://portal.azure.com/) and search app service by [Base Resource Name] which you have provided during deployment.
 
-![Search service](/Wiki/images/SearchAppService.png)
+![Search service](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SearchAppService.png)
 
 6. Go to Configuration from the side menu bar and double click on **App:TeamsAppId**, Update its value with app Id and make sure to save the changes after updating.
 
-![Update catalog](/Wiki/images/UpdateCatalogId.png)
+![Update catalog](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/UpdateCatalogId.png)
 
 6. Restart the app service
 
-![Restart service](/Wiki/images/RestartAppService.png)
+![Restart service](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RestartAppService.png)
 
 ### Troubleshooting
 
