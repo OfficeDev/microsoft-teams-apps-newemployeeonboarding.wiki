@@ -1,5 +1,3 @@
-# Data stores
-
 The app uses the following data store:
 All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
 
