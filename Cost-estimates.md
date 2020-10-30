@@ -1,9 +1,7 @@
-
-# Cost estimates 
 ## Assumptions 
 The estimate below assumes: 
 - Tenant has 1 team containing 1000 users. 
-- Each user performs approximately 73 calls per month. 
+- Each user performs approximately makes 75 calls per month. 
 
 ## SKU recommendations 
 The recommended SKU for a production environment is: 
