@@ -233,7 +233,7 @@ This step covers the Teams application package creation for teams scope and make
 8. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
 9. Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-![Create the Teams app packages]https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/ManifestUI.PNG)
+![Create the Teams app packages](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/ManifestUI.png)
 
 ## Step 8: Run the apps in Microsoft Teams
 
@@ -260,15 +260,15 @@ This step covers the Teams application package creation for teams scope and make
 
 5. Go back to Azure Portal [here](https://portal.azure.com/) and search app service by [Base Resource Name] which you have provided during deployment.
 
-![Search service](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SearchAppService.png)
+![Search service](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/SearchAppService.PNG)
 
 6. Go to Configuration from the side menu bar and double click on **App:TeamsAppId**, Update its value with app Id and make sure to save the changes after updating.
 
-![Update catalog](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/UpdateCatalogId.png)
+![Update catalog](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/UpdateCatalogId.PNG)
 
 6. Restart the app service
 
-![Restart service](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RestartAppService.png)
+![Restart service](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RestartAppService.PNG)
 
 ### Troubleshooting
 
