@@ -1,8 +1,6 @@
-# Solution overview
-
 New Employee Onboarding app will simplify and ease the process of onboarding the new hires into the organization. This app will prompt new hires to complete some immediate activities when they join, allow them to experience predefined Onboarding Journey of activities and trainings ,nudging them along to complete onboarding at a proper pace.
 
-![Solution Overview](/wiki/images/ArchitectureDiagram.png)
+![Solution Overview](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/ArchitectureDiagram.png)
 
 **NEO Bot:**
 - This is a web application built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 3.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-3.1). NEO is a bot that will ease the process of onboarding the new hires into the organization. It also implements an Onboarding tab to show the training list week wise.
@@ -39,7 +37,7 @@ New Employee Onboarding app will simplify and ease the process of onboarding the
 
 
 **Application Insights:**
-- Application insights is used for tracking and logging. Details are provided in section [Telemetry](/wiki/Telemetry.md).
+- Application insights is used for tracking and logging. Details are provided in section [Telemetry](Telemetry).
 
 **Data stores:**
 - The web app is using Azure table storage for data storage due to its cost-effective pricing model and providing support for No-SQL data models.
