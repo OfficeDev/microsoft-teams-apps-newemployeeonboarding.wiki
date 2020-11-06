@@ -87,7 +87,7 @@ If you already have a security group registered in Azure AD, then skip first 4 s
 
 1.  Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-newemployeeonboarding%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-newemployeeonboarding%2Fmain%2FDeployment%2Fazuredeploy.json)
 
 2. When prompted, log in to your Azure subscription.
 3. Azure will create a **Custom deployment** based on the ARM template and ask you to fill in the template parameters.
