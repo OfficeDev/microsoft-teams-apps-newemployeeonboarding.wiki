@@ -184,12 +184,12 @@ Verify that you are on the same Azure AD tenant than your O365 users and where M
 	- Under **Client secrets** section, click on **+ New client secret**.
 	- Add a description (Name of the secret) for the secret and select an expiry time (as per the requirement). 
 	- Click **Add**
-	- Before leaving this page, copy the secret and save it in the text file you created earlier..
+	- Before leaving this page, copy the secret and save it in the text file you created earlier.
 
 [[/images/multitenant_app_secret.png|Secret overview]]
 
 At this point you have 3 values saved to be used later:
-- **Application (client) ID** which will be later used during ARM deployment as Bot Client Id and in manifest files as <<botId>>
+- **Application (client) ID** which will be later used during ARM deployment as Bot Client Id and in manifest files as `<<botId>>`
 - **Client secret** for the bot which will be later used during ARM deployment as Bot Client secret
 - **Directory (tenant) ID**  
 
@@ -197,7 +197,7 @@ At this point you have 3 values saved to be used later:
 
 If you already have a security group registered in Azure AD, then skip first 4 steps below
 
-1. Log in to the Azure Portal for your subscription, and go to the **Groups** blade [here(https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/AllGroups).
+1. Log in to the Azure Portal for your subscription, and go to the **Groups** blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/AllGroups).
 2. Click on **New Group**.
 
 [[/images/NewSecurityGroup.png|New Security Group]]
@@ -243,7 +243,6 @@ If your SharePoint hub is already configured, you can skip the steps below, but 
 7. Fill in the following IDs in the template:
 	- **Bot Client ID**: The application (client) ID of the Microsoft Teams Bot app.
 	- **Bot Client Secret**: The client secret of the Microsoft Teams Bot app.
-	- **Tenant Id**: The tenant ID of your application.
 
 Make sure that you’ve pasted the values exactly as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
@@ -387,17 +386,17 @@ This step covers the Teams application package creation for teams scope and make
 
 1. Open the `Manifest\manifest.json` file in a text editor.
 2. Change the placeholder fields in the manifest to values appropriate for your organization.
-* `developer.name` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
-* `developer.websiteUrl`
-* `developer.privacyUrl`
-* `developer.termsOfUseUrl`
-3.	Change the <<botId>> placeholder to your **Azure AD application's ID ** from above. This is the same GUID that you entered in the template under Bot Client ID.
-4.	Change <<SharePointNewHireCheckListUrl>> placeholder with Complete learning plan URL which you have recorded before and also make sure replace << azurefdurl >> with 'https://[baseresourcename].azurewebsites.us'.
-5.	In the validDomains section, replace the <<appDomain>> with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.us. For example if you chose "newhireonboarding " as the base name, change the placeholder to newhireonboarding.azurewebsites.us.
+- `developer.name` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
+- `developer.websiteUrl`
+- `developer.privacyUrl`
+- `developer.termsOfUseUrl`
+3.	Change the `<<botId>>` placeholder to your **Azure AD application's ID ** from above. This is the same GUID that you entered in the template under Bot Client ID.
+4.	Change `<<SharePointNewHireCheckListUrl>>` placeholder with Complete learning plan URL which you have recorded before and also make sure replace `<<azurefdurl>>` with 'https://[baseresourcename].azurewebsites.us'.
+5.	In the validDomains section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be [BaseResourceName].azurewebsites.us. For example if you chose "newhireonboarding " as the base name, change the placeholder to newhireonboarding.azurewebsites.us.
 6.	Note : please make sure to not add https:// in valid domains. Also make sure to add "token.botframework.com" and SharePoint tenant name that you have recorded before in "validDomains" section.
-7.	In the webApplicationInfo section, replace the <<botId>> with Bot Client ID of the app created in Step 1. Also replace <<ApplicationIdURI>> with following Application URI appended with bot client id. This will be as follows for example api:// newhireonboarding.azurewebsites.us/19c1102a-fffe-46c4-9a85-016bec13e0ab where newhireonboarding is the base resource URL and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the bot client id.
-8.	Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
-9.	Make sure that the 3 files are the top level of the ZIP package, with no nested folders.
+7.	In the webApplicationInfo section, replace the `<<botId>>` with Bot Client ID of the app created in Step 1. Also replace `<<ApplicationIdURI>>` with following Application URI appended with bot client id. This will be as follows for example api://newhireonboarding.azurewebsites.us/19c1102a-fffe-46c4-9a85-016bec13e0ab where newhireonboarding is the base resource URL and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the bot client id.
+8.	Create a ZIP package with the manifest.json, en-US.json, color.png, and outline.png. The two image files are the icons for your app in Teams.
+9.	Make sure that the 4 files are the top level of the ZIP package, with no nested folders.
 
 [[/images/ManifestUI.png|Create the Teams app packages]]
 
