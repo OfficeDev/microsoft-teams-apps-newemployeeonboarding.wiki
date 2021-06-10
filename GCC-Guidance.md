@@ -152,7 +152,7 @@ To begin, you will need:
 
 - An Azure Commercial subscription where you can create the following resources:  
 	- Bot Channels Registration
-A copy of the New Employee Onboarding app GitHub repo ([https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding))
+- A copy of the New Employee Onboarding app GitHub repo ([https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding))
 
 - Estimated deployment time: This depends on you getting the MSIT approval. Installation itself will take about 30 to 45 mins.
 - User roles needed to perform the deployment: IT admin.
@@ -161,7 +161,7 @@ A copy of the New Employee Onboarding app GitHub repo ([https://github.com/Offic
 
 ### Step 1: Register Azure AD application:
 
-Register two Azure AD application in directory where the Team's users are homed (Office 365 GCC + Azure Commercial):  one for author bot, and another for user bot.
+Register an Azure AD application in directory where the Team's users are homed (Office 365 GCC + Azure Commercial):
 
 1. Log in to the Azure Portal for your subscription, and go to the **App registrations** blade [here](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
 Verify that you are on the same Azure AD tenant than your O365 users and where Microsoft Teams is deployed.
@@ -379,7 +379,7 @@ Note: The domain part of the **Scope name** displayed just below the text field 
 
 	j. Click **Save**.
 
- [[/images/AddSettings.png|Set up authentication for the app]]
+ [[/images/AddSettings.PNG|Set up authentication for the app]]
 
 ### Step 8: Create the Teams app packages
 
@@ -426,15 +426,15 @@ This step covers the Teams application package creation for teams scope and make
 
 5. Go back to Azure Portal [here](https://portal.azure.com/) and search app service by [Base Resource Name] which you have provided during deployment.
 
-[[/images/SearchAppService.png|Search service]]
+[[/images/SearchAppService.PNG|Search service]]
 
 6. Go to Configuration from the side menu bar and double click on **App:TeamsAppId**, Update its value with app Id and make sure to save the changes after updating.
 
-[[/images/UpdateCatalogId.png|Update catalog]]
+[[/images/UpdateCatalogId.PNG|Update catalog]]
 
 6. Restart the app service
 
-[[/images/RestartAppService.png|Restart service]]
+[[/images/RestartAppService.PNG|Restart service]]
 
 ### Troubleshooting
 
