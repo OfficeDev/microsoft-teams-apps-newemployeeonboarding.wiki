@@ -220,7 +220,7 @@ If you already have a security group registered in Azure AD, then skip first 4 s
 
 ### Step 3: Configure SharePoint Hub
 
-If your SharePoint hub is already configured, you can skip the steps below, but we recommend saving the values mentioned below. You’ll use them during ARM deployment. Otherwise, get started by clicking [SharePoint configuration](TODO)
+If your SharePoint hub is already configured, you can skip the steps below, but we recommend saving the values mentioned below. You’ll use them during ARM deployment. Otherwise, get started by clicking [SharePoint configuration](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/SharePoint-configuration)
 
 1. SharePoint site name.
 2. SharePoint site new hire check list name.
