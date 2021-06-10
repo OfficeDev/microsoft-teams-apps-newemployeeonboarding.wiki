@@ -8,7 +8,7 @@ Microsoft Cloud for Government provides a comprehensive cloud platform designed 
 
 Depending on the cloud offerings that are used, there are differences to consider in terms of service availability and URLs to access and manage those services. Here is a global representation of these different configuration across Office 365, Azure and Power Platform for Commercial and US Gov cloud offerings. 
 
-[[/Images/GCCHigh1.png|GCCHigh1]]
+[[/images/GCCHigh1.png|GCCHigh1]]
 
 If you need more information on these offerings for US Sovereign Cloud, please refer to the following article - https://aka.ms/AA632wo 
 
@@ -127,7 +127,7 @@ To register a bot as an application in Microsoft Teams, the bot needs to be regi
 
 Here is a high-level representation for the hybrid deployment.
 
-[[/Images/GCCHigh2.png|GCCHigh2]]
+[[/images/GCCHigh2.png|GCCHigh2]]
 
 The hybrid deployment guide considers these multiple Azure subscriptions and Azure AD tenant. It also details the sequence and order of deployment of these resources.
 
@@ -172,13 +172,13 @@ Verify that you are on the same Azure AD tenant than your O365 users and where M
 		- Select **Web**
 		- Set the URL to [https://token.botframework.com/.auth/web/redirect](https://token.botframework.com/.auth/web/redirect)
 
-[[/Images/multitenant_app_creation.png|multitenant_creation]]
+[[/images/multitenant_app_creation.png|multitenant_creation]]
 
 3. Select **Register**.
 4. When the app is registered, you'll be taken to the app's **Overview** page. Copy the **Application (client) ID** and **Directory (tenant) ID**. We recommend that you save these ID's  in a text file, using an application like Notepad, so you can easily retrieve them as instructed at a later point in the process.
 5. Verify that the **Supported account types** is set to **Multiple organizations**.
 
-[[/Images/multitenant_app_overview.png|Overview]]
+[[/images/multitenant_app_overview.png|Overview]]
 
 6. In the navigation pane, click **Certificates & secrets** to create a secret for your application. 
 	- Under **Client secrets** section, click on **+ New client secret**.
@@ -186,7 +186,7 @@ Verify that you are on the same Azure AD tenant than your O365 users and where M
 	- Click **Add**
 	- Before leaving this page, copy the secret and save it in the text file you created earlier..
 
-[[/Images/multitenant_app_secret.png|Secret overview]]
+[[/images/multitenant_app_secret.png|Secret overview]]
 
 At this point you have 3 values saved to be used later:
 - **Application (client) ID** which will be later used during ARM deployment as Bot Client Id and in manifest files as <<botId>>
@@ -200,23 +200,23 @@ If you already have a security group registered in Azure AD, then skip first 4 s
 1. Log in to the Azure Portal for your subscription, and go to the **Groups** blade [here(https://portal.azure.com/#blade/Microsoft_AAD_IAM/GroupsManagementMenuBlade/AllGroups).
 2. Click on **New Group**.
 
-[[/Images/NewSecurityGroup.png|New Security Group]]
+[[/images/NewSecurityGroup.png|New Security Group]]
 
 3. Add members (new hires) to security group.
 
-[[/Images/SecurityGroupAddMembers.png|Security Group Members]]
+[[/images/SecurityGroupAddMembers.png|Security Group Members]]
 
 4. Click on **Create**.
 
-[[/Images/CreateSecurityGroup.png|Create Security Group]]
+[[/images/CreateSecurityGroup.png|Create Security Group]]
 
 5. Search for security group by group name.
 
-[[/Images/SearchSecurityGroup.png|Search Security Group]]
+[[/images/SearchSecurityGroup.png|Search Security Group]]
 
 6. Go to Security Group Overview and copy **Object ID** and save it in your text file.
 
-[[/Images/SecurityGroupOverview.png|Security Group Overview]]
+[[/images/SecurityGroupOverview.png|Security Group Overview]]
 
 ### Step 3: Configure SharePoint Hub
 
@@ -257,7 +257,7 @@ Make sure that you’ve pasted the values exactly as-is, with no extra spaces. T
 
 13. Once deleted, click on "Configure Microsoft Teams Channel" icon inside "Add a featured Channel". Select "Microsoft Teams for Government" and click on Save.
 
-[[/Images/BotChannelGovernment.PNG|Add channel to bot]]
+[[/images/BotChannelGovernment.PNG|Add channel to bot]]
 
 ### Step 5: Deploy remaining resources to your Azure Government subscription
 
@@ -302,13 +302,13 @@ Make sure that you’ve pasted the values exactly as-is, with no extra spaces. T
 5. Select **Accounts in any organizational directory (Any Azure AD directory - Multitenant)** under Supported account types and click **+Add a platform**.
 6. On the flyout menu, select **Web**
 
-[[/Images/RedirectUrlMenu.png|Set up authentication for the app]]
+[[/images/RedirectUrlMenu.png|Set up authentication for the app]]
 
 7. Add `https://[baseresourcename].azurewebsites.us/signin-simple-end` under Redirect URLs and select the check boxes **Access tokens** and **ID tokens** and then click **Configure**.
 
 8. From the left menu under **Manage**, select **Expose an API**.
 
-[[/Images/ExposeAnApiMenu.png|Set up authentication for the app]]
+[[/images/ExposeAnApiMenu.png|Set up authentication for the app]]
 
 9. Select the **Set** link to generate the Application ID URI in the form of `api://{BotID}`. Insert your app Domain (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of: `api://app Domain/{BotID}`
 - for e.g.: `api://newhireonboarding.azurewebsites.us/c6c1f32b-5e55-4997-881a-753cc1d563b7`.
@@ -379,7 +379,7 @@ Note: The domain part of the **Scope name** displayed just below the text field 
 
 	j. Click **Save**.
 
- [[/Images/AddSettings.png|Set up authentication for the app]]
+ [[/images/AddSettings.png|Set up authentication for the app]]
 
 ### Step 8: Create the Teams app packages
 
@@ -399,7 +399,7 @@ This step covers the Teams application package creation for teams scope and make
 8.	Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 9.	Make sure that the 3 files are the top level of the ZIP package, with no nested folders.
 
-[[/Images/ManifestUI.png|Create the Teams app packages]]
+[[/images/ManifestUI.png|Create the Teams app packages]]
 
 ## Step 9: Run the apps in Microsoft Teams
 
@@ -414,27 +414,27 @@ This step covers the Teams application package creation for teams scope and make
 1. Go to the Teams admin portal, [here](https://admin.teams.microsoft.com/dashboard)
 2. Go to **Manage app** section from side menu bar
 
-[[/Images/ManageDashboard.png|Manage app dashboard]]
+[[/images/ManageDashboard.png|Manage app dashboard]]
 
 3. Search for **New Employee Onboarding** 
 
-[[/Images/SearchApp.png|Search app]]
+[[/images/SearchApp.png|Search app]]
 
 4. Copy the **App ID**
 
-[[/Images/CopyAppId.png|Copy app id]]
+[[/images/CopyAppId.png|Copy app id]]
 
 5. Go back to Azure Portal [here](https://portal.azure.com/) and search app service by [Base Resource Name] which you have provided during deployment.
 
-[[/Images/SearchAppService.png|Search service]]
+[[/images/SearchAppService.png|Search service]]
 
 6. Go to Configuration from the side menu bar and double click on **App:TeamsAppId**, Update its value with app Id and make sure to save the changes after updating.
 
-[[/Images/UpdateCatalogId.png|Update catalog]]
+[[/images/UpdateCatalogId.png|Update catalog]]
 
 6. Restart the app service
 
-[[/Images/RestartAppService.png|Restart service]]
+[[/images/RestartAppService.png|Restart service]]
 
 ### Troubleshooting
 
