@@ -1,6 +1,6 @@
 ## Go to below URL to do site provisioning:
 
-[https://lookbook.microsoft.com/details/75e60a32-9849-4ed4-b83e-b2b08983ad19](https://lookbook.microsoft.com/details/75e60a32-9849-4ed4-b83e-b2b08983ad19)  
+[https://lookbook.microsoft.com/details/388a159f-475b-4557-9088-c9073a26c576](https://lookbook.microsoft.com/details/388a159f-475b-4557-9088-c9073a26c576)  
 * Login with your tenant admin credentials.
 
 ![sharepoint_overview](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/Sharepoint_Image1.PNG)
