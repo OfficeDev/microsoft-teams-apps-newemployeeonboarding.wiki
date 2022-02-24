@@ -31,7 +31,7 @@ Register one Azure AD application in your tenant's directory
 5. Verify that the **Supported account types** is set to **Multiple organizations**.
 
 
-![Overview](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/Wiki/images/multitenant_app_overview.png)
+![Overview](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/multitenant_app_overview.png)
 
 6. In the navigation pane, click **Certificates & secrets** to create a secret for your application. 
 	- Under **Client secrets** section, click on **+ New client secret**.
