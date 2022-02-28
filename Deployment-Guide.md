@@ -191,8 +191,8 @@ Note: The domain part of the **Scope name** displayed just below the text field 
 ### Step 6: Set up authentication for bot
 
 1. Note the name of the bot that you deployed, which is [BaseResourceName].
-2. Go to azure portal [here](https://portal.azure.com/) and search for your bot.
-3. Click on the bot in the application list. Under **Settings**, click on **Add Setting**.
+2. Go to azure portal [here](https://portal.azure.com/) and search for your web app bot.
+3. Click on the bot in the application list. Under **Settings**, click on **Configuration -> Add OAuth Connection Settings**.
 4. Fill in the form as follows:
 
 	a. For **Name**, enter **NewHireOnboardingAuth**. You'll use it in your bot code.
