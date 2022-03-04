@@ -137,7 +137,7 @@ NOTE: If you plan to use a custom domain name instead of relying on Azure Front 
 
 ![Set up authentication for the app](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RedirectUrlMenu.png)
 
-7. Add `https://[baseresourcename].azurefd.net/signin-simple-end` under Redirect URLs and select the check boxes **Access tokens** and **ID tokens** and then click **Configure**.
+7. Add `https://[baseresourcename].azurefd.net/signin-simple-end` and `https://token.botframework.com/.auth/web/redirect' under Redirect URLs and select the check boxes **Access tokens** and **ID tokens** and then click **Configure**.
 
 ![Set up authentication for the app](https://github.com/OfficeDev/microsoft-teams-apps-newemployeeonboarding/wiki/images/RedirectUrlConfiguration.png)
 
